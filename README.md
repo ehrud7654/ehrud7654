@@ -43,9 +43,9 @@ Rooted in avionics, exploring aerospace, space, and defense.
 ### Awards
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-dark.svg?v=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-light.svg?v=6">
-  <img alt="Awards: DRIFT Minister's Award 2026.06; OLA Best Project 2026.06; ROADY Excellence 2026.08; NEW:LEARN Excellence 2026.11; Farmhani Excellence 2024.05" src="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-light.svg?v=6" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/awards-compact-v1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/awards-compact-v1-light.svg">
+  <img alt="Awards: DRIFT Minister's Award 2026.06; OLA Best Project 2026.06; ROADY Excellence 2026.08; NEW:LEARN Excellence 2026.11; Farmhani Excellence 2024.05" src="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/awards-compact-v1-light.svg" width="100%">
 </picture>
 
 <details>
