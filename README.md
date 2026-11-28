@@ -43,21 +43,21 @@ Rooted in avionics, exploring aerospace, space, and defense.
 ### Awards
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-dark.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-light.svg?v=4">
-  <img alt="Awards: Minister of Employment and Labor Award 2026, Best Project Team 2026, SSAFY Autonomous Project Excellence Award 2026, SSAFY Common Project Excellence Award 2026, Capstone Design Excellence Award 2024" src="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-light.svg?v=4" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-light.svg?v=5">
+  <img alt="Awards: DRIFT 2026.06, OLA 2026.06, ROADY 2026.08, NEW:LEARN 2026.11, Farmhani 2024.05" src="https://raw.githubusercontent.com/ehrud7654/ehrud7654/master/assets/patches-light.svg?v=5" width="100%">
 </picture>
 
 <details>
 <summary>Award details · 수상 상세</summary>
 <br>
 
-| Award | Event | Year | Project |
+| Award | Event | Date | Project |
 | :--- | :--- | :--- | :--- |
-| **Minister of Employment and Labor Award**<br><sub>고용노동부 장관상</sub> | SSAFY × Kakao Tech Bootcamp AI Hackathon | 2026 | [DRIFT ↗](https://github.com/Seongmiin2/DRIFT) |
-| **Best Project Team**<br><sub>최우수팀</sub> | SSAFY first-semester project competition<br><sub>SSAFY 1학기 프로젝트 경진대회</sub> | 2026 | [OLA ↗](https://github.com/ehrud7654/OLA) |
-| **Excellence Award**<br><sub>우수상</sub> | SSAFY autonomous project<br><sub>SSAFY 자율 프로젝트</sub> | 2026 | [NEW:LEARN ↗](https://github.com/a102-NEWLEARN/NEW-LEARN) |
-| **Excellence Award**<br><sub>우수상</sub> | SSAFY common project<br><sub>SSAFY 공통 프로젝트</sub> | 2026 | [ROADY ↗](https://github.com/ehrud7654/ROADY) |
-| **Excellence Award**<br><sub>우수상</sub> | Capstone Design Competition<br><sub>캡스톤디자인 경진대회</sub> | 2024 | 팜하니 (smart farm) |
+| **Minister of Employment and Labor Award**<br><sub>고용노동부 장관상</sub> | SSAFY × Kakao Tech Bootcamp AI Hackathon<br><sub>SSAFY × 카카오 AI 해커톤</sub> | 2026.06 | [DRIFT ↗](https://github.com/Seongmiin2/DRIFT) |
+| **Best Project Team**<br><sub>최우수상</sub> | SSAFY first-semester integrated project<br><sub>SSAFY 1학기 관통 프로젝트</sub> | 2026.06 | [OLA ↗](https://github.com/ehrud7654/OLA) |
+| **Excellence Award**<br><sub>우수상</sub> | SSAFY second-semester common project<br><sub>SSAFY 2학기 공통 프로젝트</sub> | 2026.08 | [ROADY ↗](https://github.com/ehrud7654/ROADY) |
+| **Excellence Award**<br><sub>우수상</sub> | SSAFY second-semester autonomous project<br><sub>SSAFY 2학기 자율 프로젝트</sub> | 2026.11 | [NEW:LEARN ↗](https://github.com/a102-NEWLEARN/NEW-LEARN) |
+| **Excellence Award**<br><sub>우수상</sub> | Capstone Design Competition<br><sub>캡스톤디자인 경진대회</sub> | 2024.05 | 팜하니 (smart farm) |
 
 </details>
